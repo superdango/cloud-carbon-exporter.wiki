@@ -6,14 +6,14 @@
 
 ## GCP
 
-* `storage.googleapis.com/Bucket`
-* `sqladmin.googleapis.com/Instance`
 * `compute.googleapis.com/Instance`
 * `compute.googleapis.com/Disk`
 * `compute.googleapis.com/RegionDisk`
+* `storage.googleapis.com/Bucket`
+* `sqladmin.googleapis.com/Instance`
 
 ## SCW
 
 * `none` 
 
-_automatically generated on Monday, 28-Apr-25 14:57:16 UTC_
+_automatically generated on Monday, 28-Apr-25 18:01:53 UTC_
