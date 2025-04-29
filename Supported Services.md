@@ -1,8 +1,9 @@
 ## AWS
 
+* `rds/instance`
+* `s3/bucket`
 * `ec2/instance`
 * `ec2/volume`
-* `rds/instance`
 
 ## GCP
 
@@ -16,4 +17,4 @@
 
 * `none` 
 
-_automatically generated on Monday, 28-Apr-25 18:01:53 UTC_
+_automatically generated on Tuesday, 29-Apr-25 14:20:56 UTC_
