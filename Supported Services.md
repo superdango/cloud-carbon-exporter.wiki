@@ -1,3 +1,15 @@
+## GCP
+
+* `compute.googleapis.com/Instance`
+* `compute.googleapis.com/Disk`
+* `compute.googleapis.com/RegionDisk`
+* `storage.googleapis.com/Bucket`
+* `sqladmin.googleapis.com/Instance`
+
+## SCW
+
+* `none` 
+
 ## AWS
 
 * `ec2/instance`
@@ -5,16 +17,4 @@
 * `rds/instance`
 * `s3/bucket`
 
-## GCP
-
-* `sqladmin.googleapis.com/Instance`
-* `compute.googleapis.com/Instance`
-* `compute.googleapis.com/Disk`
-* `compute.googleapis.com/RegionDisk`
-* `storage.googleapis.com/Bucket`
-
-## SCW
-
-* `none` 
-
-_automatically generated on Friday, 09-May-25 13:49:39 UTC_
+_automatically generated on Wednesday, 21-May-25 09:49:01 UTC_
